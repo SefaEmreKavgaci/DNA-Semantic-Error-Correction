@@ -87,8 +87,6 @@ We evaluated methods using dual metrics to capture both syntactic and semantic a
 └── README.md
 ```
 
-*Note: Source code is currently being refactored from research notebooks into a modular, reproducible pipeline. Check back soon for the full implementation!*
-
 ---
 
 ## Getting Started
@@ -113,8 +111,6 @@ pipeline = HybridPipeline(
 # Process noisy DNA reads
 corrected_sequence = pipeline.correct(noisy_reads, reference_genome)
 ```
-
-*Full usage examples and tutorials coming soon.*
 
 ---
 
@@ -146,8 +142,8 @@ By treating DNA as a language and leveraging pre-trained genomic language models
 
 This project was developed as part of advanced coursework at **Bilkent University** by:
 
-| Name | Contribution | Contact |
-|------|-------------|---------|
+| Name | Contribution |
+|------|-------------|
 | **Sefa Emre Kavgacı** | Hybrid RRNS Pipeline & BER Analysis |
 | **Betül Doğrul** | SemAI-DNA Pipeline & Classification |
 | **Eslim Rana Emiroğlu** | DeepJSOC Adaptation & Evaluation |
